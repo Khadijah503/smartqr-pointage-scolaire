@@ -1,7 +1,9 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import 'package:smartqr/pages/peda/peda.dart';
 import 'package:smartqr/pages/resto/resto.dart';
+import 'package:qr_code_scanner/qr_code_scanner.dart';
 
 class PrincipalHomePage extends StatelessWidget {
   const PrincipalHomePage({super.key});
@@ -16,55 +18,52 @@ class PrincipalHomePage extends StatelessWidget {
       body: Stack(
         children: [
           const Positioned(
-              top: 30,
+              top: 350,
               left: 20,
               child: Text(
                 "Que voulez-vous parcourir ?",
                 style: TextStyle(fontSize: 25, fontWeight: FontWeight.bold),
               )),
           const Positioned(
-              top: 105,
-              left: 110,
+              bottom: 125,
+              left: 30,
               child: Text(
                 "Volet Pedagogique ",
                 style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
               )),
-          // Image en arrière-plan (décommenter pour utiliser)
-          /*
-          Image.asset(
-            'assets/images/logo.jpg',
-            width: double.infinity, // Remplir la largeur de l'écran
-            height: double.infinity, // Remplir la hauteur de l'écran
-            fit: BoxFit.cover, // Adapter l'image à l'écran
-          ),
-          */
-
           Positioned(
-            top: 140,
-            right: 40,
+            top: 420,
             child: Padding(
-              padding: const EdgeInsets.only(left: 10, right: 10),
-              child: Container(
-                width: 300,
-                height: 200,
-                decoration: const BoxDecoration(
-                    image: DecorationImage(
-                  image: AssetImage("assets/images/peda.jpg"),
-                  fit: BoxFit.cover,
-                )),
+              padding: const EdgeInsets.only(right: 1),
+              child: InkWell(
+                onTap: () {
+                  Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                          builder: (context) => const PedaPage()));
+                },
+                child: Container(
+                  width: 200,
+                  height: 170,
+                  decoration: const BoxDecoration(
+                      image: DecorationImage(
+                    image: AssetImage("assets/images/peda.jpg"),
+                    fit: BoxFit.cover,
+                  )),
+                ),
               ),
             ),
           ),
           const Positioned(
-              bottom: 300,
-              left: 135,
+              bottom: 125,
+              right: 30,
               child: Text(
                 "Restauration ",
                 style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
               )),
           Positioned(
-            bottom: 100,
-            right: 100,
+            top: 430,
+            right: 5,
             child: Padding(
                 padding: const EdgeInsets.only(left: 10, right: 10),
                 child: InkWell(
@@ -75,8 +74,8 @@ class PrincipalHomePage extends StatelessWidget {
                             builder: (context) => const RestoPage()));
                   },
                   child: Container(
-                    width: 190,
-                    height: 220,
+                    width: 140,
+                    height: 160,
                     decoration: const BoxDecoration(
                         image: DecorationImage(
                       image: AssetImage("assets/images/resto.png"),

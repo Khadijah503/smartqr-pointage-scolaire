@@ -1,12 +1,42 @@
 import 'package:flutter/material.dart';
-import 'package:smartqr/pages/home/PrincipalHome.dart';
+import 'package:smartqr/pages/home/PrincipalHomeStudent.dart';
 
-class LoginPageStudent extends StatelessWidget {
-  LoginPageStudent({super.key});
+class LoginPageStudent extends StatefulWidget {
+  const LoginPageStudent({super.key});
 
+  @override
+  // ignore: library_private_types_in_public_api
+  _LoginPageStudentState createState() => _LoginPageStudentState();
+}
+
+class _LoginPageStudentState extends State<LoginPageStudent> {
   // Controllers pour capturer les entrées utilisateur
   final TextEditingController emailController = TextEditingController();
   final TextEditingController passwordController = TextEditingController();
+  final TextEditingController classeController = TextEditingController();
+
+  // Liste des départements disponibles
+  final List<String> departements = [
+    'Tronc Commun',
+    'GC',
+    'GEM',
+    'GIT',
+    'AERO',
+    'GI'
+  ];
+  // Variable pour stocker le département sélectionné
+  String? selectedDepartement;
+
+  // Liste des niveaux disponibles
+  final List<String> niveau = [
+    'TC1',
+    'TC2',
+    'DIC1',
+    'DIC2',
+    'DIC3',
+  ];
+  // Variable pour stocker le niveau sélectionné
+  String? selectedLevel;
 
   @override
   Widget build(BuildContext context) {
@@ -35,7 +65,57 @@ class LoginPageStudent extends StatelessWidget {
                 fontWeight: FontWeight.bold,
               ),
             ),
-            const SizedBox(height: 60),
+            const SizedBox(height: 40),
+            const Text(
+              'Département',
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+            ),
+            const SizedBox(height: 8),
+            DropdownButtonFormField<String>(
+              value: selectedDepartement,
+              hint: const Text('Choisissez votre département'),
+              decoration: const InputDecoration(
+                border: OutlineInputBorder(),
+                contentPadding: EdgeInsets.symmetric(horizontal: 10),
+              ),
+              items: departements.map((String option) {
+                return DropdownMenuItem<String>(
+                  value: option,
+                  child: Text(option),
+                );
+              }).toList(),
+              onChanged: (String? newValue) {
+                setState(() {
+                  selectedDepartement = newValue; // Mise à jour de la sélection
+                });
+              },
+            ),
+            const SizedBox(height: 20),
+            const Text(
+              'Niveau',
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+            ),
+            const SizedBox(height: 8),
+            DropdownButtonFormField<String>(
+              value: selectedLevel,
+              hint: const Text('Choisissez votre Niveau'),
+              decoration: const InputDecoration(
+                border: OutlineInputBorder(),
+                contentPadding: EdgeInsets.symmetric(horizontal: 10),
+              ),
+              items: niveau.map((String option2) {
+                return DropdownMenuItem<String>(
+                  value: option2,
+                  child: Text(option2),
+                );
+              }).toList(),
+              onChanged: (String? newValue) {
+                setState(() {
+                  selectedLevel = newValue; // Mise à jour de la sélection
+                });
+              },
+            ),
+            const SizedBox(height: 20),
             const Text(
               'Adresse e-mail',
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
@@ -50,7 +130,7 @@ class LoginPageStudent extends StatelessWidget {
               ),
               keyboardType: TextInputType.emailAddress,
             ),
-            const SizedBox(height: 35),
+            const SizedBox(height: 20),
             const Text(
               'Mot de passe',
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
@@ -58,14 +138,14 @@ class LoginPageStudent extends StatelessWidget {
             const SizedBox(height: 8),
             TextField(
               controller: passwordController,
-              decoration: InputDecoration(
+              decoration: const InputDecoration(
                 border: OutlineInputBorder(),
                 labelText: 'Entrez votre mot de passe',
                 hintText: '••••••••',
               ),
               obscureText: true, // Cache le mot de passe
             ),
-            const SizedBox(height: 84),
+            const SizedBox(height: 50),
             Center(
               child: ElevatedButton(
                 onPressed: () {
