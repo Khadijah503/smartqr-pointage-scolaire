@@ -43,15 +43,6 @@ class PedaPage extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 10),
-                  const Container(
-                    width: 40,
-                    height: 60,
-                    decoration: const BoxDecoration(
-                      image: DecorationImage(
-                        image: AssetImage("assets/images/services.png"),
-                      ),
-                    ),
-                  ), // Un espace entre les éléments
                 ],
               ),
 
