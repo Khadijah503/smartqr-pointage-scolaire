@@ -10,7 +10,7 @@ class PrincipalHomePageP extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: const Color.fromARGB(255, 147, 173, 208),
+        backgroundColor: Colors.white,
       ),
       backgroundColor: Colors.white, // Utilisez le background ici
       body: Stack(

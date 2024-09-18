@@ -1,72 +1,87 @@
 import 'package:flutter/material.dart';
 import 'package:smartqr/pages/home/PrincipalHomeStudent.dart';
+import 'package:smartqr/pages/home/home2.dart';
+import 'package:smartqr/pages/planning/planning.dart';
+import 'package:smartqr/pages/profil/profiletu.dart';
+import 'package:smartqr/pages/services/services.dart';
 
-class PedaPage extends StatelessWidget {
+class PedaPage extends StatefulWidget {
   const PedaPage({super.key});
+
+  @override
+  State<PedaPage> createState() => _PedaPageState();
+}
+
+class _PedaPageState extends State<PedaPage> {
+  int selectedindex = 0;
+  static final List<Widget> _widgetOptions = <Widget>[
+    const ServicesPage(),
+    const PlanningPage(),
+    ProfilPageS(),
+    const PrincipalHomePage(),
+  ];
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
-      appBar: AppBar(
-        backgroundColor: const Color.fromARGB(255, 147, 173, 208),
+      body: Center(
+        child: _widgetOptions.elementAt(selectedindex),
       ),
-      body: Padding(
-        padding: const EdgeInsets.all(40.0),
-        child: Align(
-          alignment: Alignment.bottomLeft,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start, // Alignement à gauche
-            children: [
-              // Premier Row pour les icones
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  InkWell(
-                    onTap: () {
-                      Navigator.pushReplacement(
-                        context,
-                        MaterialPageRoute(
-                          builder: (context) => const PrincipalHomePage(),
-                        ),
-                      );
-                    },
-                    child: Container(
-                      width: 40,
-                      height: 60,
-                      decoration: const BoxDecoration(
-                        image: DecorationImage(
-                          image: AssetImage("assets/images/home.png"),
-                        ),
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                ],
-              ),
-
-              // Deuxième Row pour ajouter "Accueil" et autres éléments
-              const SizedBox(
-                height: 5,
-              ), // Un espace entre les deux Row
-              const Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Text(
-                    "Accueil",
-                    style: TextStyle(
-                      fontSize: 11,
-                      color: Colors.black,
-                    ),
-                  ),
-                  SizedBox(width: 10), // Un autre espace si nécessaire
-                  // Tu peux ajouter d'autres éléments ici
-                ],
-              ),
-            ],
+      bottomNavigationBar: BottomNavigationBar(
+        type: BottomNavigationBarType.fixed,
+        selectedItemColor: const Color.fromARGB(255, 88, 149, 199),
+        items: [
+          BottomNavigationBarItem(
+            activeIcon: Image.asset(
+              "assets/images/services2.png",
+              height: 32,
+            ),
+            icon: Image.asset(
+              "assets/images/services.png",
+              height: 20,
+            ),
+            label: "Services",
           ),
-        ),
+          BottomNavigationBarItem(
+            activeIcon: Image.asset(
+              "assets/images/planning2.png",
+              height: 32,
+            ),
+            icon: Image.asset(
+              "assets/images/planning.png",
+              height: 20,
+            ),
+            label: "Planning",
+          ),
+          BottomNavigationBarItem(
+            activeIcon: Image.asset(
+              "assets/images/profil2.png",
+              height: 32,
+            ),
+            icon: Image.asset(
+              "assets/images/profil.png",
+              height: 20,
+            ),
+            label: "Profil",
+          ),
+          BottomNavigationBarItem(
+            activeIcon: Image.asset(
+              "assets/images/home2.png",
+              height: 32,
+            ),
+            icon: Image.asset(
+              "assets/images/home.png",
+              height: 20,
+            ),
+            label: "Accueil",
+          ),
+        ],
+        currentIndex: selectedindex,
+        onTap: (int index) {
+          setState(() {
+            selectedindex = index;
+          });
+        },
       ),
     );
   }

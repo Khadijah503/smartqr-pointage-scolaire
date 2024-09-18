@@ -51,7 +51,7 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
             color: Color.fromARGB(255, 4, 31, 53),
           ),
         ),
-        backgroundColor: const Color.fromARGB(255, 147, 173, 208),
+        backgroundColor: Colors.white,
       ),
       body: Padding(
         padding: const EdgeInsets.all(16.0), // Padding global pour espacement

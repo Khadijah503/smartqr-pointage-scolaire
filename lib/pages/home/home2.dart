@@ -10,15 +10,7 @@ class HomePage2 extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        title: const Text(
-          'Accueil',
-          style: TextStyle(
-            fontSize: 30,
-            fontWeight: FontWeight.bold,
-            color: Color.fromARGB(255, 4, 31, 53),
-          ),
-        ),
-        backgroundColor: const Color.fromARGB(255, 147, 173, 208),
+        backgroundColor: Colors.white,
       ),
       body: Column(
         children: [
