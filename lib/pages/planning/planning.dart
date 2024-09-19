@@ -6,7 +6,11 @@ class PlanningPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Planning')),
+      backgroundColor: Colors.white,
+      appBar: AppBar(
+        title: const Text('Planning'),
+        backgroundColor: Colors.white,
+      ),
       body: const Center(child: Text('Page Planning')),
     );
   }

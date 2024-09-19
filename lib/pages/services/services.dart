@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:smartqr/pages/profil/profiletu.dart';
 import 'package:smartqr/pages/services/PagesServices/historique.dart';
 import 'package:smartqr/pages/services/PagesServices/notif.dart';
 import 'package:smartqr/pages/services/PagesServices/stats.dart';
@@ -15,17 +16,61 @@ class _ServicesPageState extends State<ServicesPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.white,
+      appBar: AppBar(
+        backgroundColor: Colors.white,
+        actions: [
+          const Column(
+            crossAxisAlignment: CrossAxisAlignment
+                .start, // Aligne les textes verticalement à gauche
+            children: [
+              Text(
+                "Khadidiatou DIOME",
+                style: TextStyle(
+                    fontSize: 16, fontWeight: FontWeight.bold, height: 2),
+              ),
+              Text(
+                "DIC1 GIT",
+                style: TextStyle(
+                    fontSize: 14,
+                    color: Colors.grey), // Style du texte "DIC1 GIT"
+              ),
+            ],
+          ),
+          const SizedBox(
+            width: 20,
+          ),
+          InkWell(
+            onTap: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => ProfilPageS()),
+              );
+            },
+            child: ClipOval(
+              child: Image.asset(
+                "assets/images/khadijah.jpeg",
+                width: 60,
+                height: 60,
+                fit: BoxFit.cover,
+              ),
+            ),
+          ),
+          const SizedBox(
+            width: 20,
+          )
+        ],
+      ),
       body: Stack(
         children: [
           // Background content
           Padding(
-            padding: const EdgeInsets.only(top: 150, left: 10),
+            padding: const EdgeInsets.only(top: 100, left: 10),
             child: Column(
               children: [
                 // Historique section
                 GestureDetector(
                   onTap: () {
-                    // Action à effectuer lors du tap sur l'image Historique
                     Navigator.push(
                       context,
                       MaterialPageRoute(
@@ -47,20 +92,26 @@ class _ServicesPageState extends State<ServicesPage> {
                         decoration: BoxDecoration(
                           image: const DecorationImage(
                             image: AssetImage("assets/images/today.webp"),
-                            fit: BoxFit.cover,
                           ),
                           borderRadius: BorderRadius.circular(10),
+                          color: const Color.fromARGB(255, 229, 243, 252),
+                          boxShadow: [
+                            BoxShadow(
+                              color: const Color.fromARGB(255, 71, 142, 187)
+                                  .withOpacity(0.5),
+                              blurRadius: 10,
+                              offset: const Offset(0, 15),
+                            ),
+                          ],
                         ),
                       ),
                     ],
                   ),
                 ),
                 const SizedBox(height: 30),
-
                 // Services section
                 GestureDetector(
                   onTap: () {
-                    // Action à effectuer lors du tap sur l'image Statistiques
                     Navigator.push(
                       context,
                       MaterialPageRoute(
@@ -78,13 +129,21 @@ class _ServicesPageState extends State<ServicesPage> {
                       ),
                       Container(
                         width: 175,
-                        height: 235,
+                        height: 190,
                         decoration: BoxDecoration(
                           image: const DecorationImage(
                             image: AssetImage("assets/images/stats.png"),
-                            fit: BoxFit.cover,
                           ),
                           borderRadius: BorderRadius.circular(10),
+                          color: const Color.fromARGB(255, 229, 243, 252),
+                          boxShadow: [
+                            BoxShadow(
+                              color: const Color.fromARGB(255, 71, 142, 187)
+                                  .withOpacity(0.5),
+                              blurRadius: 10,
+                              offset: const Offset(0, 15),
+                            ),
+                          ],
                         ),
                       ),
                     ],
@@ -93,15 +152,12 @@ class _ServicesPageState extends State<ServicesPage> {
               ],
             ),
           ),
-          // Overlay content (Paramètres and Rapports)
           Padding(
-            padding: const EdgeInsets.only(top: 150, left: 205),
+            padding: const EdgeInsets.only(top: 100, left: 205),
             child: Column(
               children: [
-                // Paramètres section
                 GestureDetector(
                   onTap: () {
-                    // Action à effectuer lors du tap sur l'image Notifications
                     Navigator.push(
                       context,
                       MaterialPageRoute(
@@ -119,24 +175,29 @@ class _ServicesPageState extends State<ServicesPage> {
                       ),
                       Container(
                         width: 175,
-                        height: 250,
+                        height: 190,
                         decoration: BoxDecoration(
                           image: const DecorationImage(
                             image: AssetImage("assets/images/msg.png"),
-                            fit: BoxFit.cover,
                           ),
                           borderRadius: BorderRadius.circular(10),
+                          color: const Color.fromARGB(255, 229, 243, 252),
+                          boxShadow: [
+                            BoxShadow(
+                              color: const Color.fromARGB(255, 71, 142, 187)
+                                  .withOpacity(0.5),
+                              blurRadius: 10,
+                              offset: const Offset(0, 15),
+                            ),
+                          ],
                         ),
                       ),
                     ],
                   ),
                 ),
-                const SizedBox(height: 5),
-
-                // Rapports section
+                const SizedBox(height: 30),
                 GestureDetector(
                   onTap: () {
-                    // Action à effectuer lors du tap sur l'image Historique
                     Navigator.push(
                       context,
                       MaterialPageRoute(
@@ -154,13 +215,21 @@ class _ServicesPageState extends State<ServicesPage> {
                       ),
                       Container(
                         width: 175,
-                        height: 250,
+                        height: 190,
                         decoration: BoxDecoration(
                           image: const DecorationImage(
                             image: AssetImage("assets/images/historique.png"),
-                            fit: BoxFit.cover,
                           ),
                           borderRadius: BorderRadius.circular(10),
+                          color: const Color.fromARGB(255, 229, 243, 252),
+                          boxShadow: [
+                            BoxShadow(
+                              color: const Color.fromARGB(255, 71, 142, 187)
+                                  .withOpacity(0.5),
+                              blurRadius: 10,
+                              offset: const Offset(0, 15),
+                            ),
+                          ],
                         ),
                       ),
                     ],
