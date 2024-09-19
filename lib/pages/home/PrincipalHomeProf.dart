@@ -1,5 +1,4 @@
-import 'dart:convert';
-
+// ignore: file_names
 import 'package:flutter/material.dart';
 import 'package:smartqr/pages/resto/resto.dart';
 
