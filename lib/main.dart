@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:smartqr/pages/home/home1.dart';
-import 'package:smartqr/pages/home/home2.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {

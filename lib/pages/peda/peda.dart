@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:smartqr/pages/home/PrincipalHomeStudent.dart';
 import 'package:smartqr/pages/planning/planning.dart';
 import 'package:smartqr/pages/profil/profiletu.dart';
-import 'package:smartqr/pages/services/services.dart';
+import 'package:smartqr/pages/servicesEtu/services.dart';
 
 class PedaPage extends StatefulWidget {
   const PedaPage({super.key});

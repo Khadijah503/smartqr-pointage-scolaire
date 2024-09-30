@@ -17,8 +17,7 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   void _navigateToHome() async {
-    await Future.delayed(const Duration(
-        seconds: 2)); // Temps d'affichage de l'écran de démarrage
+    await Future.delayed(const Duration(seconds: 2));
     // ignore: use_build_context_synchronously
     Navigator.of(context).pushReplacement(
       MaterialPageRoute(
@@ -31,6 +30,7 @@ class _SplashScreenState extends State<SplashScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
+        title: const Text('Welcome'), // Ajout d'un titre à l'AppBar
         backgroundColor: const Color.fromARGB(255, 147, 173, 208),
       ),
       backgroundColor: Colors.white,
@@ -42,6 +42,7 @@ class _SplashScreenState extends State<SplashScreen> {
               'assets/images/logo.jpg',
               width: 500,
               height: 500,
+              fit: BoxFit.cover, // Pour une meilleure gestion de l'image
             ),
             const SizedBox(height: 10),
             const Text(

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:smartqr/pages/profil/profiletu.dart';
-import 'package:smartqr/pages/services/PagesServices/historique.dart';
-import 'package:smartqr/pages/services/PagesServices/notif.dart';
-import 'package:smartqr/pages/services/PagesServices/stats.dart';
-import 'package:smartqr/pages/services/PagesServices/today.dart';
+import 'package:smartqr/pages/servicesEtu/PagesServices/historique.dart';
+import 'package:smartqr/pages/servicesEtu/PagesServices/notif.dart';
+import 'package:smartqr/pages/servicesEtu/PagesServices/stats.dart';
+import 'package:smartqr/pages/servicesEtu/PagesServices/today.dart';
 
 class ServicesPage extends StatefulWidget {
   const ServicesPage({super.key});
