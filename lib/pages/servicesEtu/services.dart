@@ -21,8 +21,7 @@ class _ServicesPageState extends State<ServicesPage> {
         backgroundColor: Colors.white,
         actions: [
           const Column(
-            crossAxisAlignment: CrossAxisAlignment
-                .start, // Aligne les textes verticalement à gauche
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
                 "Khadidiatou DIOME",
@@ -31,15 +30,11 @@ class _ServicesPageState extends State<ServicesPage> {
               ),
               Text(
                 "DIC1 GIT",
-                style: TextStyle(
-                    fontSize: 14,
-                    color: Colors.grey), // Style du texte "DIC1 GIT"
+                style: TextStyle(fontSize: 10, color: Colors.grey),
               ),
             ],
           ),
-          const SizedBox(
-            width: 20,
-          ),
+          const SizedBox(width: 20),
           InkWell(
             onTap: () {
               Navigator.push(
@@ -56,14 +51,11 @@ class _ServicesPageState extends State<ServicesPage> {
               ),
             ),
           ),
-          const SizedBox(
-            width: 20,
-          )
+          const SizedBox(width: 20)
         ],
       ),
       body: Stack(
         children: [
-          // Background content
           Padding(
             padding: const EdgeInsets.only(top: 100, left: 10),
             child: Column(
@@ -91,14 +83,17 @@ class _ServicesPageState extends State<ServicesPage> {
                         height: 190,
                         decoration: BoxDecoration(
                           image: const DecorationImage(
-                            image: AssetImage("assets/images/today.webp"),
+                            image: AssetImage("assets/images/today.avif"),
+                            fit: BoxFit
+                                .cover, // Ensure the image covers the container
                           ),
                           borderRadius: BorderRadius.circular(10),
-                          color: const Color.fromARGB(255, 229, 243, 252),
+                          color: Colors
+                              .transparent, // Set background to transparent
                           boxShadow: [
                             BoxShadow(
-                              color: const Color.fromARGB(255, 71, 142, 187)
-                                  .withOpacity(0.5),
+                              color: const Color.fromARGB(255, 241, 229, 207)
+                                  .withOpacity(0.8),
                               blurRadius: 10,
                               offset: const Offset(0, 15),
                             ),
@@ -133,13 +128,15 @@ class _ServicesPageState extends State<ServicesPage> {
                         decoration: BoxDecoration(
                           image: const DecorationImage(
                             image: AssetImage("assets/images/stats.png"),
+                            fit: BoxFit.cover,
                           ),
                           borderRadius: BorderRadius.circular(10),
-                          color: const Color.fromARGB(255, 229, 243, 252),
+                          color: Colors
+                              .transparent, // Set background to transparent
                           boxShadow: [
                             BoxShadow(
-                              color: const Color.fromARGB(255, 71, 142, 187)
-                                  .withOpacity(0.5),
+                              color: const Color.fromARGB(255, 241, 229, 207)
+                                  .withOpacity(0.8),
                               blurRadius: 10,
                               offset: const Offset(0, 15),
                             ),
@@ -178,14 +175,16 @@ class _ServicesPageState extends State<ServicesPage> {
                         height: 190,
                         decoration: BoxDecoration(
                           image: const DecorationImage(
-                            image: AssetImage("assets/images/msg.png"),
+                            image: AssetImage("assets/images/notif.png"),
+                            fit: BoxFit.cover,
                           ),
                           borderRadius: BorderRadius.circular(10),
-                          color: const Color.fromARGB(255, 229, 243, 252),
+                          color: Colors
+                              .transparent, // Set background to transparent
                           boxShadow: [
                             BoxShadow(
-                              color: const Color.fromARGB(255, 71, 142, 187)
-                                  .withOpacity(0.5),
+                              color: const Color.fromARGB(255, 241, 229, 207)
+                                  .withOpacity(0.8),
                               blurRadius: 10,
                               offset: const Offset(0, 15),
                             ),
@@ -218,14 +217,16 @@ class _ServicesPageState extends State<ServicesPage> {
                         height: 190,
                         decoration: BoxDecoration(
                           image: const DecorationImage(
-                            image: AssetImage("assets/images/historique.png"),
+                            image: AssetImage("assets/images/historique.webp"),
+                            fit: BoxFit.cover,
                           ),
                           borderRadius: BorderRadius.circular(10),
-                          color: const Color.fromARGB(255, 229, 243, 252),
+                          color: Colors
+                              .transparent, // Set background to transparent
                           boxShadow: [
                             BoxShadow(
-                              color: const Color.fromARGB(255, 71, 142, 187)
-                                  .withOpacity(0.5),
+                              color: const Color.fromARGB(255, 241, 229, 207)
+                                  .withOpacity(0.8),
                               blurRadius: 10,
                               offset: const Offset(0, 15),
                             ),

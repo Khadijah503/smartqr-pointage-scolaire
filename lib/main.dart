@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
-      home: const SplashScreen(), // Utilisez SplashScreen comme écran d'accueil
+      home: const HomePage2(), // Utilisez SplashScreen comme écran d'accueil
     );
   }
 }

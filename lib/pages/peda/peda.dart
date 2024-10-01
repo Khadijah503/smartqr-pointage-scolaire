@@ -29,11 +29,11 @@ class _PedaPageState extends State<PedaPage> {
       bottomNavigationBar: BottomNavigationBar(
         backgroundColor: Colors.white,
         type: BottomNavigationBarType.fixed,
-        selectedItemColor: const Color.fromARGB(255, 118, 185, 227),
+        selectedItemColor: const Color.fromARGB(255, 228, 161, 16),
         items: [
           BottomNavigationBarItem(
             activeIcon: Image.asset(
-              "assets/images/services2.png",
+              "assets/images/services.png",
               height: 32,
             ),
             icon: Image.asset(
@@ -44,7 +44,7 @@ class _PedaPageState extends State<PedaPage> {
           ),
           BottomNavigationBarItem(
             activeIcon: Image.asset(
-              "assets/images/planning2.png",
+              "assets/images/planning.png",
               height: 32,
             ),
             icon: Image.asset(
@@ -55,22 +55,22 @@ class _PedaPageState extends State<PedaPage> {
           ),
           BottomNavigationBarItem(
             activeIcon: Image.asset(
-              "assets/images/profil2.png",
+              "assets/images/compte.png",
               height: 32,
             ),
             icon: Image.asset(
-              "assets/images/profil.png",
+              "assets/images/compte.png",
               height: 20,
             ),
             label: "Profil",
           ),
           BottomNavigationBarItem(
             activeIcon: Image.asset(
-              "assets/images/home2.png",
+              "assets/images/accueil.png",
               height: 32,
             ),
             icon: Image.asset(
-              "assets/images/home.png",
+              "assets/images/accueil.png",
               height: 20,
             ),
             label: "Accueil",

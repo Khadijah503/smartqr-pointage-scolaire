@@ -43,14 +43,6 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        title: const Text(
-          'Connexion Etudiant',
-          style: TextStyle(
-            fontSize: 25,
-            fontWeight: FontWeight.bold,
-            color: Color.fromARGB(255, 4, 31, 53),
-          ),
-        ),
         backgroundColor: Colors.white,
       ),
       body: Padding(
@@ -58,17 +50,20 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text(
-              'Bienvenue,',
-              style: TextStyle(
-                fontSize: 50,
-                fontWeight: FontWeight.bold,
+            Center(
+              child: Image.asset(
+                "assets/images/compte.png",
+                width: 200,
+                height: 100,
               ),
             ),
             const SizedBox(height: 40),
             const Text(
               'Département',
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+              style: TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                  color: Color.fromARGB(255, 173, 115, 33)),
             ),
             const SizedBox(height: 8),
             DropdownButtonFormField<String>(
@@ -93,7 +88,10 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
             const SizedBox(height: 20),
             const Text(
               'Niveau',
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+              style: TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                  color: Color.fromARGB(255, 173, 115, 33)),
             ),
             const SizedBox(height: 8),
             DropdownButtonFormField<String>(
@@ -118,7 +116,10 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
             const SizedBox(height: 20),
             const Text(
               'Adresse e-mail',
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+              style: TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                  color: Color.fromARGB(255, 173, 115, 33)),
             ),
             const SizedBox(height: 8),
             TextField(
@@ -133,7 +134,10 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
             const SizedBox(height: 20),
             const Text(
               'Mot de passe',
-              style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+              style: TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.bold,
+                  color: Color.fromARGB(255, 173, 115, 33)),
             ),
             const SizedBox(height: 8),
             TextField(
@@ -155,17 +159,19 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
                           builder: (context) => PrincipalHomePage()));
                 },
                 style: ElevatedButton.styleFrom(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 50,
-                    vertical: 15,
-                  ),
-                  backgroundColor: const Color.fromARGB(
-                      255, 129, 157, 204), // Couleur du bouton
-                ),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 50,
+                      vertical: 15,
+                    ),
+                    backgroundColor: const Color.fromARGB(
+                        255, 173, 115, 33) // Couleur du bouton
+                    ),
                 child: const Text(
                   'Se connecter',
                   style: TextStyle(
-                      fontSize: 18, color: Color.fromARGB(255, 0, 3, 6)),
+                    fontSize: 18,
+                    color: Color.fromARGB(255, 0, 3, 6),
+                  ),
                 ),
               ),
             ),

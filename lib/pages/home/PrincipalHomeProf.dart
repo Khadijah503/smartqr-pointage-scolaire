@@ -47,53 +47,12 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.white,
-        actions: [
-          const Column(
-            crossAxisAlignment: CrossAxisAlignment
-                .start, // Aligne les textes verticalement à gauche
-            children: [
-              Text(
-                "Mr Sidibe",
-                style: TextStyle(
-                    fontSize: 16, fontWeight: FontWeight.bold, height: 2),
-              ),
-              Text(
-                "Professeur",
-                style: TextStyle(
-                    fontSize: 14,
-                    color: Colors.grey), // Style du texte "DIC1 GIT"
-              ),
-            ],
-          ),
-          const SizedBox(
-            width: 40,
-          ),
-          InkWell(
-            onTap: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(builder: (context) => ProfilPageP()),
-              );
-            },
-            child: ClipOval(
-              child: Image.asset(
-                "assets/images/sidibe.jpg",
-                width: 60,
-                height: 60,
-                fit: BoxFit.cover,
-              ),
-            ),
-          ),
-          const SizedBox(
-            width: 20,
-          )
-        ],
       ),
       backgroundColor: Colors.white,
       body: Stack(
         children: [
           Padding(
-            padding: const EdgeInsets.only(top: 330, left: 20),
+            padding: const EdgeInsets.only(top: 350, left: 30),
             child: Column(
               children: [
                 // Historique section
@@ -110,23 +69,23 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
                       const Text(
                         'Mes Cours',
                         style: TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight.bold,
-                        ),
+                            fontSize: 18,
+                            fontWeight: FontWeight.bold,
+                            color: Color.fromARGB(255, 212, 126, 6)),
                       ),
                       Container(
                         width: 120,
                         height: 120,
                         decoration: BoxDecoration(
                           image: const DecorationImage(
-                            image: AssetImage("assets/images/cours.webp"),
+                            image: AssetImage("assets/images/cours.png"),
                           ),
                           borderRadius: BorderRadius.circular(10),
-                          color: const Color.fromARGB(255, 229, 243, 252),
+                          color: Colors.transparent,
                           boxShadow: [
                             BoxShadow(
-                              color: const Color.fromARGB(255, 71, 142, 187)
-                                  .withOpacity(0.5),
+                              color: const Color.fromARGB(255, 241, 229, 207)
+                                  .withOpacity(0.8),
                               blurRadius: 10,
                               offset: const Offset(0, 15),
                             ),
@@ -151,9 +110,9 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
                       const Text(
                         'Statistiques',
                         style: TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight.bold,
-                        ),
+                            fontSize: 18,
+                            fontWeight: FontWeight.bold,
+                            color: Color.fromARGB(255, 212, 126, 6)),
                       ),
                       Container(
                         width: 120,
@@ -163,11 +122,11 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
                             image: AssetImage("assets/images/stats.png"),
                           ),
                           borderRadius: BorderRadius.circular(10),
-                          color: const Color.fromARGB(255, 229, 243, 252),
+                          color: Colors.transparent,
                           boxShadow: [
                             BoxShadow(
-                              color: const Color.fromARGB(255, 71, 142, 187)
-                                  .withOpacity(0.5),
+                              color: const Color.fromARGB(255, 241, 229, 207)
+                                  .withOpacity(0.8),
                               blurRadius: 10,
                               offset: const Offset(0, 15),
                             ),
@@ -181,7 +140,7 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
             ),
           ),
           Padding(
-            padding: const EdgeInsets.only(top: 330, left: 250),
+            padding: const EdgeInsets.only(top: 350, left: 240),
             child: Column(
               children: [
                 GestureDetector(
@@ -197,23 +156,23 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
                       const Text(
                         'Notifications',
                         style: TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight.bold,
-                        ),
+                            fontSize: 18,
+                            fontWeight: FontWeight.bold,
+                            color: Color.fromARGB(255, 212, 126, 6)),
                       ),
                       Container(
                         width: 120,
                         height: 120,
                         decoration: BoxDecoration(
                           image: const DecorationImage(
-                            image: AssetImage("assets/images/msg.png"),
+                            image: AssetImage("assets/images/notif.png"),
                           ),
                           borderRadius: BorderRadius.circular(10),
-                          color: const Color.fromARGB(255, 229, 243, 252),
+                          color: Colors.transparent,
                           boxShadow: [
                             BoxShadow(
-                              color: const Color.fromARGB(255, 71, 142, 187)
-                                  .withOpacity(0.5),
+                              color: const Color.fromARGB(255, 241, 229, 207)
+                                  .withOpacity(0.8),
                               blurRadius: 10,
                               offset: const Offset(0, 15),
                             ),
@@ -237,23 +196,23 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
                       const Text(
                         'Historique',
                         style: TextStyle(
-                          fontSize: 18,
-                          fontWeight: FontWeight.bold,
-                        ),
+                            fontSize: 18,
+                            fontWeight: FontWeight.bold,
+                            color: Color.fromARGB(255, 212, 126, 6)),
                       ),
                       Container(
                         width: 120,
                         height: 120,
                         decoration: BoxDecoration(
                           image: const DecorationImage(
-                            image: AssetImage("assets/images/historique.png"),
+                            image: AssetImage("assets/images/historique.webp"),
                           ),
                           borderRadius: BorderRadius.circular(10),
-                          color: const Color.fromARGB(255, 229, 243, 252),
+                          color: Colors.transparent,
                           boxShadow: [
                             BoxShadow(
-                              color: const Color.fromARGB(255, 71, 142, 187)
-                                  .withOpacity(0.5),
+                              color: const Color.fromARGB(255, 241, 229, 207)
+                                  .withOpacity(0.8),
                               blurRadius: 10,
                               offset: const Offset(0, 15),
                             ),
@@ -327,14 +286,13 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
 
           // Buttons for Generating and Scanning QR Code
           Positioned(
-            top: 275,
-            left: 80,
+            top: 280,
+            left: 55,
             child: ElevatedButton(
               style: ElevatedButton.styleFrom(
-                backgroundColor: const Color.fromARGB(255, 250, 252, 252),
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 10, vertical: 1),
-                minimumSize: const Size(5, 5),
+                backgroundColor: const Color.fromARGB(255, 244, 208, 158),
+                padding: const EdgeInsets.symmetric(horizontal: 1, vertical: 1),
+                minimumSize: const Size(1, 1),
               ),
               onPressed: () {
                 setState(() {
@@ -343,24 +301,19 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
                 });
               },
               child: const Text(
-                'Générer',
-                style: TextStyle(
-                    color: Colors.black,
-                    fontSize: 13,
-                    fontWeight: FontWeight.bold),
+                'Générer QR Code',
+                style: TextStyle(color: Colors.black),
               ),
             ),
           ),
-
           Positioned(
-            top: 275,
-            left: 240,
+            top: 280,
+            right: 40,
             child: ElevatedButton(
               style: ElevatedButton.styleFrom(
-                backgroundColor: const Color.fromARGB(255, 250, 252, 252),
-                padding:
-                    const EdgeInsets.symmetric(horizontal: 10, vertical: 1),
-                minimumSize: const Size(5, 5),
+                backgroundColor: const Color.fromARGB(255, 244, 208, 158),
+                padding: const EdgeInsets.symmetric(horizontal: 1, vertical: 1),
+                minimumSize: const Size(1, 1),
               ),
               onPressed: () {
                 setState(() {
@@ -368,11 +321,8 @@ class _PrincipalHomePagePState extends State<PrincipalHomePageP> {
                 });
               },
               child: const Text(
-                'Scanner',
-                style: TextStyle(
-                    color: Colors.black,
-                    fontSize: 13,
-                    fontWeight: FontWeight.bold),
+                'Scanner QR Code',
+                style: TextStyle(color: Colors.black),
               ),
             ),
           ),
