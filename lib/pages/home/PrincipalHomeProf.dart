@@ -2,7 +2,6 @@
 import 'package:flutter/material.dart';
 import 'package:qr_flutter/qr_flutter.dart';
 import 'package:qr_code_scanner/qr_code_scanner.dart';
-import 'package:smartqr/pages/profil/profilprof.dart';
 import 'package:smartqr/pages/servicesProf/historique.dart';
 import 'package:smartqr/pages/servicesProf/mes_cours.dart';
 import 'package:smartqr/pages/servicesProf/notif.dart';
