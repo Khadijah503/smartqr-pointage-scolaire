@@ -63,7 +63,7 @@ class LoginPageProf extends StatelessWidget {
                 decoration: InputDecoration(
                   border: const OutlineInputBorder(),
                   labelText: 'Entrez votre Email',
-                  hintText: 'ex: khadijah@ept.sn',
+                  hintText: 'ex: ciss@ept.sn',
                   filled: true,
                   fillColor: Colors.white.withOpacity(0.8), // Transparence
                 ),
