@@ -118,7 +118,7 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
               labelWidget("Adresse e-mail"),
               const SizedBox(height: 8),
               CustomFormField(
-                hintText: "ex: khadijah@ept.sn",
+                hintText: "name@ept.sn",
                 keyboardType: TextInputType.emailAddress,
                 validator: (val) {
                   if (val == null || !val.isValidMail) {
@@ -131,7 +131,7 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
               labelWidget("Mot de passe"),
               const SizedBox(height: 8),
               CustomFormField(
-                hintText: '.........',
+                hintText: 'mot-de-passe',
                 obstext: true,
                 validator: (val) {
                   if (val == null || !val.isValidPassword) {
