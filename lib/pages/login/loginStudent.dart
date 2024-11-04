@@ -118,7 +118,7 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
               labelWidget("Adresse e-mail"),
               const SizedBox(height: 8),
               CustomFormField(
-                hintText: "name@ept.sn",
+                hintText: "ex: khadijah@ept.sn",
                 keyboardType: TextInputType.emailAddress,
                 validator: (val) {
                   if (val == null || !val.isValidMail) {
@@ -130,15 +130,15 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
               const SizedBox(height: 20),
               labelWidget("Mot de passe"),
               const SizedBox(height: 8),
-              CustomFormField(
-                hintText: 'mot-de-passe',
+              const CustomFormField(
+                hintText: '.........',
                 obstext: true,
-                validator: (val) {
+                /* validator: (val) {
                   if (val == null || !val.isValidPassword) {
                     return "Le mot de passe doit contenir au moins 8 caractères, une majuscule, un chiffre et un caractère spécial.";
                   }
                   return null; // Password is valid
-                },
+                }, */
               ),
               const SizedBox(height: 50),
               Center(
