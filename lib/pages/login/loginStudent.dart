@@ -118,34 +118,33 @@ class _LoginPageStudentState extends State<LoginPageStudent> {
               labelWidget("Adresse e-mail"),
               const SizedBox(height: 8),
               CustomFormField(
-                hintText: "name@ept.sn",
+                hintText: "khadijah@ept.sn",
                 keyboardType: TextInputType.emailAddress,
                 validator: (val) {
                   if (val == null || !val.isValidMail) {
-                    return "Entrez un email valide"; // Return error message
+                    return "Entrez votre email ";
                   }
-                  return null; // Email is valid
+                  return null;
                 },
               ),
               const SizedBox(height: 20),
               labelWidget("Mot de passe"),
               const SizedBox(height: 8),
-              CustomFormField(
-                hintText: 'mot-de-passe',
+              const CustomFormField(
+                hintText: '........',
                 obstext: true,
-                validator: (val) {
+                /* validator: (val) {
                   if (val == null || !val.isValidPassword) {
                     return "Le mot de passe doit contenir au moins 8 caractères, une majuscule, un chiffre et un caractère spécial.";
                   }
                   return null; // Password is valid
-                },
+                }, */
               ),
               const SizedBox(height: 50),
               Center(
                 child: ElevatedButton(
                   onPressed: () {
                     if (_formKey.currentState!.validate()) {
-                      // Only navigate if the form is valid
                       Navigator.push(
                         context,
                         MaterialPageRoute(
