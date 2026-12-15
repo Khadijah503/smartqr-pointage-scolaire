@@ -1,16 +1,27 @@
-# smartqr
+# SmartQr : pointage et cantine par QR-Code
 
-A new Flutter project.
+Application mobile pour un établissement scolaire, qui remplace la feuille de présence papier et simplifie l'accès au restaurant.
 
-## Getting Started
+## Fonctionnalités
 
-This project is a starting point for a Flutter application.
+**Côté élève**
+- QR-Code personnel scanné par l'enseignant pour le pointage.
+- Emploi du temps, cours du jour, historique de présence et statistiques.
+- Achat de tickets de restauration en ligne et accès au restaurant par QR-Code.
+- Notifications.
 
-A few resources to get you started if this is your first Flutter project:
+**Côté enseignant**
+- Scan des QR-Codes des élèves pour faire l'appel.
+- Liste de ses cours, historique des séances et statistiques de présence.
+- Envoi de notifications.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Lancer l'application
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
+
+**Stack** : Flutter, Dart, `mobile_scanner`, `qr_flutter`, `pretty_qr_code`.
+
+Projet réalisé par Khadidiatou Diome.
